@@ -1,0 +1,48 @@
+{
+    "ProteomicsAnalysis.ms_files": [
+        "/path/to/sample1.mzML",
+        "/path/to/sample2.mzML",
+        "/path/to/sample3.raw",
+        "/path/to/sample4.raw"
+    ],
+    "ProteomicsAnalysis.fasta_db": "/path/to/uniprot_sprot_human.fasta",
+    "ProteomicsAnalysis.contaminant_db": "/path/to/crap.fasta",
+    "ProteomicsAnalysis.sample_info_csv": "/path/to/sample_info.csv",
+
+    "ProteomicsAnalysis.go_annotation_db": "/path/to/go_annotation.tsv",
+    "ProteomicsAnalysis.kegg_annotation_db": "/path/to/kegg_annotation.tsv",
+    "ProteomicsAnalysis.string_db": "/path/to/9606.protein.links.v12.0.txt",
+
+    "ProteomicsAnalysis.precursor_tolerance": 20,
+    "ProteomicsAnalysis.fragment_tolerance": 20,
+    "ProteomicsAnalysis.enzyme": "Trypsin",
+    "ProteomicsAnalysis.missed_cleavages": 2,
+    "ProteomicsAnalysis.fixed_modifications": "Carbamidomethyl (C)",
+    "ProteomicsAnalysis.variable_modifications": "Oxidation (M)",
+    "ProteomicsAnalysis.enable_second_engine": false,
+
+    "ProteomicsAnalysis.psm_fdr": 0.01,
+    "ProteomicsAnalysis.protein_fdr": 0.01,
+    "ProteomicsAnalysis.min_unique_peptides": 1,
+
+    "ProteomicsAnalysis.quant_method": "LFQ",
+    "ProteomicsAnalysis.normalization": "median",
+
+    "ProteomicsAnalysis.fc_threshold": 1.5,
+    "ProteomicsAnalysis.pvalue_threshold": 0.05,
+    "ProteomicsAnalysis.imputation_method": "MinProb",
+
+    "ProteomicsAnalysis.enrichment_pvalue": 0.05,
+    "ProteomicsAnalysis.string_score": 400,
+
+    "ProteomicsAnalysis.docker_thermorawfileparser": "quay.io/biocontainers/thermorawfileparser:1.4.3--ha8f3691_0",
+    "ProteomicsAnalysis.docker_msfragger": "proteomics-msfragger:latest",
+    "ProteomicsAnalysis.docker_comet": "proteomics-comet:latest",
+    "ProteomicsAnalysis.docker_proteomics_tools": "proteomics-tools:latest",
+    "ProteomicsAnalysis.docker_proteomics_r": "proteomics-r:latest",
+
+    "ProteomicsAnalysis.search_cpu": 8,
+    "ProteomicsAnalysis.search_memory": "16G",
+    "ProteomicsAnalysis.analysis_cpu": 4,
+    "ProteomicsAnalysis.analysis_memory": "8G"
+}
